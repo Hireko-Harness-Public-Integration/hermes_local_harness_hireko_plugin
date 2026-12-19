@@ -2,7 +2,7 @@ name: hireko
 title: Hireko
 repo: https://github.com/Hireko-Harness-Public-Integration/hermes_local_harness_hireko_plugin
 subdir: .hermes-plugin
-sha: 0507e82e6d8d4c62eb74039dcebe135f328bc102
+sha: c17e63984743fb0ecf1d9653881709187b67917f
 version: "0.3.2"
 image: https://raw.githubusercontent.com/Hireko-Harness-Public-Integration/hermes_local_harness_hireko_plugin/main/.hermes-plugin/assets/hireko-image.png
 description: >-
